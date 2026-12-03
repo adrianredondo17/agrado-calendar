@@ -7,46 +7,6 @@
   ],
   "participants": [
     {
-      "date": "2026-11-29",
-      "horse": "RONCAL",
-      "stallion": "NOOZHOH CANARIAS",
-      "race": "Premio ENTRE COPAS (2011-2013) - GLADIATEUR",
-      "jockey": "E. CORALLO",
-      "number": "7",
-      "url": "https://www.todoturf.net/programa3.php?numero=238&fecha=2026-11-29 00:00:00&pais=ESP&tipo=LISO",
-      "status": "confirmed"
-    },
-    {
-      "date": "2026-11-29",
-      "horse": "MORTIROLO",
-      "stallion": "BOW CREEK",
-      "race": "Premio CEFERINO CARRASCO (POTROS)",
-      "jockey": "I. MELGAREJO",
-      "number": "9",
-      "url": "https://www.todoturf.net/programa3.php?numero=234&fecha=2026-11-29 00:00:00&pais=ESP&tipo=LISO",
-      "status": "confirmed"
-    },
-    {
-      "date": "2026-11-29",
-      "horse": "ANOTHER ROSE",
-      "stallion": "NOOZHOH CANARIAS",
-      "race": "Premio MARCOS CARRASCO",
-      "jockey": "V. JANACEK",
-      "number": "1",
-      "url": "https://www.todoturf.net/programa3.php?numero=237&fecha=2026-11-29 00:00:00&pais=ESP&tipo=LISO",
-      "status": "confirmed"
-    },
-    {
-      "date": "2026-11-29",
-      "horse": "ASAHI",
-      "stallion": "NOOZHOH CANARIAS",
-      "race": "Premio MARCOS CARRASCO",
-      "jockey": "J.C. DIESTRA",
-      "number": "7",
-      "url": "https://www.todoturf.net/programa3.php?numero=237&fecha=2026-11-29 00:00:00&pais=ESP&tipo=LISO",
-      "status": "confirmed"
-    },
-    {
       "date": "2026-12-04",
       "horse": "TETUAN",
       "stallion": "NOOZHOH CANARIAS",
@@ -564,5 +524,5 @@
       "video_url": "https://www.todoturf.net/videocarrera.php?numero=15&fecha=2026-01-25 00:00:00&pais=ESP&tipo=LISO"
     }
   ],
-  "lastUpdated": "2026-12-02T13:59:45.858230+00:00"
+  "lastUpdated": "2026-12-03T14:00:12.671059+00:00"
 }
