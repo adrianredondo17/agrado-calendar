@@ -5,7 +5,78 @@
     "RODABALLO",
     "NARANCO"
   ],
-  "participants": [],
+  "participants": [
+    {
+      "date": "2026-12-13",
+      "horse": "PICARA",
+      "stallion": "BOW CREEK",
+      "race": "Premio DOS HERMANAS AL DÍA",
+      "jockey": "J. ZAMBUDIO (57,5)",
+      "number": "2",
+      "url": "https://www.todoturf.net/programa3.php?numero=6&fecha=2026-12-13 00:00:00&pais=ESP&tipo=LISO",
+      "status": "confirmed"
+    },
+    {
+      "date": "2026-12-13",
+      "horse": "ADRI",
+      "stallion": "NOOZHOH CANARIAS",
+      "race": "Premio ASOCIACIÓN DE MUJERES PROFESIONALES DEL TURF",
+      "jockey": "J. GELABERT",
+      "number": "7",
+      "url": "https://www.todoturf.net/programa3.php?numero=10&fecha=2026-12-13 00:00:00&pais=ESP&tipo=LISO",
+      "status": "confirmed"
+    },
+    {
+      "date": "2026-12-13",
+      "horse": "ASAHI",
+      "stallion": "NOOZHOH CANARIAS",
+      "race": "Premio HIPOTOUR",
+      "jockey": "R.N. VALLE",
+      "number": "5",
+      "url": "https://www.todoturf.net/programa3.php?numero=9&fecha=2026-12-13 00:00:00&pais=ESP&tipo=LISO",
+      "status": "confirmed"
+    },
+    {
+      "date": "2026-12-13",
+      "horse": "BOLONIA",
+      "stallion": "NOOZHOH CANARIAS",
+      "race": "Premio HIPOTOUR",
+      "jockey": "J. GELABERT",
+      "number": "11",
+      "url": "https://www.todoturf.net/programa3.php?numero=9&fecha=2026-12-13 00:00:00&pais=ESP&tipo=LISO",
+      "status": "confirmed"
+    },
+    {
+      "date": "2026-12-13",
+      "horse": "TARDIGRADO EXTREM",
+      "stallion": "NOOZHOH CANARIAS",
+      "race": "Premio HIPOTOUR",
+      "jockey": "A. MARTINEZ T. (52,5)",
+      "number": "14",
+      "url": "https://www.todoturf.net/programa3.php?numero=9&fecha=2026-12-13 00:00:00&pais=ESP&tipo=LISO",
+      "status": "confirmed"
+    },
+    {
+      "date": "2026-12-13",
+      "horse": "KOOZA",
+      "stallion": "NOOZHOH CANARIAS",
+      "race": "Premio PROGRAMA TODO CABALLO",
+      "jockey": "J. GELABERT",
+      "number": "1",
+      "url": "https://www.todoturf.net/programa3.php?numero=8&fecha=2026-12-13 00:00:00&pais=ESP&tipo=LISO",
+      "status": "confirmed"
+    },
+    {
+      "date": "2026-12-13",
+      "horse": "SOMETHING",
+      "stallion": "NOOZHOH CANARIAS",
+      "race": "Premio PROGRAMA TODO CABALLO",
+      "jockey": "V. ALONSO V. (61)",
+      "number": "2",
+      "url": "https://www.todoturf.net/programa3.php?numero=8&fecha=2026-12-13 00:00:00&pais=ESP&tipo=LISO",
+      "status": "confirmed"
+    }
+  ],
   "wins": [
     {
       "date": "2026-11-22",
@@ -513,5 +584,5 @@
       "video_url": "https://www.todoturf.net/videocarrera.php?numero=15&fecha=2026-01-25 00:00:00&pais=ESP&tipo=LISO"
     }
   ],
-  "lastUpdated": "2026-12-09T13:25:38.904160+00:00"
+  "lastUpdated": "2026-12-10T13:36:16.109466+00:00"
 }
