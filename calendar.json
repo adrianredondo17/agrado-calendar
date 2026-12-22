@@ -15,6 +15,26 @@
       "number": "1",
       "url": "https://www.todoturf.net/programa3.php?numero=6364&fecha=2026-12-22 00:00:00&pais=FR&tipo=LISO",
       "status": "confirmed"
+    },
+    {
+      "date": "2026-12-27",
+      "horse": "TETUAN",
+      "stallion": "NOOZHOH CANARIAS",
+      "race": "Premio ESTADIO DEPORTIVO",
+      "jockey": "V. JANACEK",
+      "number": "1",
+      "url": "https://www.todoturf.net/programa3.php?numero=20&fecha=2026-12-27 00:00:00&pais=ESP&tipo=LISO",
+      "status": "confirmed"
+    },
+    {
+      "date": "2026-12-27",
+      "horse": "RONCAL",
+      "stallion": "NOOZHOH CANARIAS",
+      "race": "Premio ESTADIO DEPORTIVO",
+      "jockey": "I. MELGAREJO (G.Verde)",
+      "number": "4",
+      "url": "https://www.todoturf.net/programa3.php?numero=20&fecha=2026-12-27 00:00:00&pais=ESP&tipo=LISO",
+      "status": "confirmed"
     }
   ],
   "wins": [
@@ -524,5 +544,5 @@
       "video_url": "https://www.todoturf.net/videocarrera.php?numero=15&fecha=2026-01-25 00:00:00&pais=ESP&tipo=LISO"
     }
   ],
-  "lastUpdated": "2026-12-21T20:54:25.743193+00:00"
+  "lastUpdated": "2026-12-22T18:53:17.408220+00:00"
 }
