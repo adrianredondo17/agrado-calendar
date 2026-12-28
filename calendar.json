@@ -25,6 +25,16 @@
       "number": "4",
       "url": "https://www.todoturf.net/programa3.php?numero=20&fecha=2026-12-27 00:00:00&pais=ESP&tipo=LISO",
       "status": "confirmed"
+    },
+    {
+      "date": "2026-12-30",
+      "horse": "PICARA",
+      "stallion": "BOW CREEK",
+      "race": "Premio EL ABETO DE NAVIDAD",
+      "jockey": "J. ZAMBUDIO (55,5)",
+      "number": "1",
+      "url": "https://www.todoturf.net/programa3.php?numero=240&fecha=2026-12-30 00:00:00&pais=ESP&tipo=LISO",
+      "status": "confirmed"
     }
   ],
   "wins": [
@@ -534,5 +544,5 @@
       "video_url": "https://www.todoturf.net/videocarrera.php?numero=15&fecha=2026-01-25 00:00:00&pais=ESP&tipo=LISO"
     }
   ],
-  "lastUpdated": "2026-12-27T17:53:17.859860+00:00"
+  "lastUpdated": "2026-12-28T22:04:44.464571+00:00"
 }
