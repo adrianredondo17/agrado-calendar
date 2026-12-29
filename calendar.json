@@ -35,6 +35,16 @@
       "number": "1",
       "url": "https://www.todoturf.net/programa3.php?numero=240&fecha=2026-12-30 00:00:00&pais=ESP&tipo=LISO",
       "status": "confirmed"
+    },
+    {
+      "date": "2027-01-03",
+      "horse": "ADRI",
+      "stallion": "NOOZHOH CANARIAS",
+      "race": "Premio S.M. REY BALTASAR",
+      "jockey": "I. MELGAREJO",
+      "number": "6",
+      "url": "https://www.todoturf.net/programa3.php?numero=4&fecha=2027-01-03 00:00:00&pais=ESP&tipo=LISO",
+      "status": "confirmed"
     }
   ],
   "wins": [
@@ -544,5 +554,5 @@
       "video_url": "https://www.todoturf.net/videocarrera.php?numero=15&fecha=2026-01-25 00:00:00&pais=ESP&tipo=LISO"
     }
   ],
-  "lastUpdated": "2026-12-28T22:04:44.464571+00:00"
+  "lastUpdated": "2026-12-29T19:43:12.447346+00:00"
 }
